@@ -250,7 +250,10 @@ export function CoachCTA() {
                   </Button>
 
                   <p className="text-xs text-muted-foreground text-center">
-                    By submitting this form, you agree to our Terms of Service and Privacy Policy
+                    By submitting this form, you agree to our{" "}
+                    <a href="/terms" target="_blank" className="underline hover:text-foreground">Terms of Service</a>
+                    {" "}and{" "}
+                    <a href="/privacy" target="_blank" className="underline hover:text-foreground">Privacy Policy</a>
                   </p>
                 </form>
               </>
