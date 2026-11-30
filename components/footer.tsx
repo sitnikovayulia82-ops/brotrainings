@@ -1,5 +1,5 @@
 import Link from "next/link"
-import { Mail, MapPin, Instagram, Twitter, Facebook, Linkedin } from "lucide-react"
+import { Mail, MapPin, Instagram, Facebook, Linkedin } from "lucide-react"
 
 const footerLinks = {
   Platform: [
@@ -23,10 +23,9 @@ const footerLinks = {
 }
 
 const socialLinks = [
-  { icon: Instagram, href: "#", label: "Instagram" },
-  { icon: Twitter, href: "#", label: "Twitter" },
-  { icon: Facebook, href: "#", label: "Facebook" },
-  { icon: Linkedin, href: "#", label: "LinkedIn" }
+  { icon: Instagram, href: "https://www.instagram.com/brotrainings", label: "Instagram" },
+  { icon: Facebook, href: "https://www.facebook.com/share/1E8CzKdxHc/", label: "Facebook" },
+  { icon: Linkedin, href: "https://www.linkedin.com/company/brotrainings/", label: "LinkedIn" }
 ]
 
 export function Footer() {
@@ -92,6 +91,8 @@ export function Footer() {
               <a 
                 key={social.label}
                 href={social.href}
+                target="_blank"
+                rel="noopener noreferrer"
                 className="w-10 h-10 bg-card rounded-full flex items-center justify-center border border-border hover:border-primary/50 hover:bg-primary/10 transition-colors"
                 aria-label={social.label}
               >
