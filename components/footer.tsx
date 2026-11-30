@@ -84,7 +84,7 @@ export function Footer() {
         {/* Bottom */}
         <div className="mt-12 pt-8 border-t border-border flex flex-col sm:flex-row justify-between items-center gap-4">
           <p className="text-sm text-muted-foreground">
-            © {new Date().getFullYear()} Bro Trainings Inc. All rights reserved.
+            © 2024–2025 Bro Trainings Inc. All rights reserved.
           </p>
           
           <div className="flex items-center gap-4">
