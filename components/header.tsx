@@ -21,26 +21,26 @@ export function Header() {
           </Link>
 
           <nav className="hidden md:flex items-center gap-8">
-            <Link href="#about" className="text-muted-foreground hover:text-foreground transition-colors">
+            <Link href="/#about" className="text-muted-foreground hover:text-foreground transition-colors">
               About
             </Link>
-            <Link href="#sports" className="text-muted-foreground hover:text-foreground transition-colors">
+            <Link href="/#sports" className="text-muted-foreground hover:text-foreground transition-colors">
               Sports
             </Link>
-            <Link href="#how-it-works" className="text-muted-foreground hover:text-foreground transition-colors">
+            <Link href="/#how-it-works" className="text-muted-foreground hover:text-foreground transition-colors">
               How It Works
             </Link>
-            <Link href="#reviews" className="text-muted-foreground hover:text-foreground transition-colors">
+            <Link href="/#reviews" className="text-muted-foreground hover:text-foreground transition-colors">
               Reviews
             </Link>
           </nav>
 
           <div className="hidden md:flex items-center gap-4">
             <Button variant="ghost" className="text-muted-foreground hover:text-foreground" asChild>
-              <Link href="#coach-signup">Start as Coach</Link>
+              <Link href="/#coach-signup">Start as Coach</Link>
             </Button>
             <Button className="bg-primary text-primary-foreground hover:bg-primary/90" asChild>
-              <Link href="#signup">Get Started</Link>
+              <Link href="/#signup">Get Started</Link>
             </Button>
           </div>
 
@@ -58,28 +58,28 @@ export function Header() {
         <div className="md:hidden bg-background border-b border-border">
           <nav className="flex flex-col px-4 py-4 gap-4">
             <Link 
-              href="#about" 
+              href="/#about" 
               className="text-muted-foreground hover:text-foreground transition-colors py-2"
               onClick={() => setIsMenuOpen(false)}
             >
               About
             </Link>
             <Link 
-              href="#sports" 
+              href="/#sports" 
               className="text-muted-foreground hover:text-foreground transition-colors py-2"
               onClick={() => setIsMenuOpen(false)}
             >
               Sports
             </Link>
             <Link 
-              href="#how-it-works" 
+              href="/#how-it-works" 
               className="text-muted-foreground hover:text-foreground transition-colors py-2"
               onClick={() => setIsMenuOpen(false)}
             >
               How It Works
             </Link>
             <Link 
-              href="#reviews" 
+              href="/#reviews" 
               className="text-muted-foreground hover:text-foreground transition-colors py-2"
               onClick={() => setIsMenuOpen(false)}
             >
@@ -87,10 +87,10 @@ export function Header() {
             </Link>
             <div className="flex flex-col gap-2 pt-4 border-t border-border">
               <Button variant="ghost" className="justify-start" asChild>
-                <Link href="#coach-signup">Start as Coach</Link>
+                <Link href="/#coach-signup">Start as Coach</Link>
               </Button>
               <Button className="bg-primary text-primary-foreground" asChild>
-                <Link href="#signup">Get Started</Link>
+                <Link href="/#signup">Get Started</Link>
               </Button>
             </div>
           </nav>

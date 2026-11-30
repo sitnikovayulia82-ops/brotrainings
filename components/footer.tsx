@@ -3,22 +3,22 @@ import { Mail, MapPin, Instagram, Facebook, Linkedin } from "lucide-react"
 
 const footerLinks = {
   Platform: [
-    { label: "Find Coaches", href: "#sports" },
-    { label: "How It Works", href: "#how-it-works" },
-    { label: "Pricing", href: "#signup" },
-    { label: "Become a Coach", href: "#coach-signup" }
+    { label: "Find Coaches", href: "/#sports" },
+    { label: "How It Works", href: "/#how-it-works" },
+    { label: "Pricing", href: "/#signup" },
+    { label: "Become a Coach", href: "/#coach-signup" }
   ],
   Sports: [
-    { label: "Skiing", href: "#sports" },
-    { label: "Surfing", href: "#sports" },
-    { label: "Football", href: "#sports" },
-    { label: "All Sports", href: "#sports" }
+    { label: "Skiing", href: "/#sports" },
+    { label: "Surfing", href: "/#sports" },
+    { label: "Football", href: "/#sports" },
+    { label: "All Sports", href: "/#sports" }
   ],
   Company: [
-    { label: "About Us", href: "#about" },
-    { label: "Reviews", href: "#reviews" },
-    { label: "Privacy Policy", href: "#" },
-    { label: "Terms of Service", href: "#" }
+    { label: "About Us", href: "/#about" },
+    { label: "Reviews", href: "/#reviews" },
+    { label: "Privacy Policy", href: "/privacy" },
+    { label: "Terms of Service", href: "/terms" }
   ]
 }
 
