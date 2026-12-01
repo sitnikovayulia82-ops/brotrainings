@@ -9,11 +9,11 @@ export const metadata: Metadata = {
 
 export default function TermsPage() {
   return (
-    <LegalPage title="Terms of Service" updated="November 30, 2026">
+    <LegalPage title="Terms of Service" updated="January 1, 2025">
       <section>
         <p>
           These Terms of Service (&quot;Terms&quot;) apply to your use of the Bro Trainings website and services
-          (the &quot;Service&quot;), operated by Bro Trainings Inc. (&quot;Bro Trainings&quot;, &quot;we&quot;,
+          (the &quot;Service&quot;), operated by BRO Inc. under the brand Bro Trainings (&quot;Bro Trainings&quot;, &quot;we&quot;,
           &quot;us&quot;). By using the Service, you agree to these Terms.
         </p>
       </section>

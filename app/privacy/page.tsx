@@ -8,10 +8,10 @@ export const metadata: Metadata = {
 
 export default function PrivacyPage() {
   return (
-    <LegalPage title="Privacy Policy" updated="November 30, 2026">
+    <LegalPage title="Privacy Policy" updated="January 1, 2025">
       <section>
         <p>
-          Bro Trainings Inc. (&quot;Bro Trainings&quot;, &quot;we&quot;, &quot;us&quot;) respects your privacy. This
+          BRO Inc., operating under the brand Bro Trainings (&quot;Bro Trainings&quot;, &quot;we&quot;, &quot;us&quot;), respects your privacy. This
           policy explains what information we collect when you use brotrainings.com and related pages (the
           &quot;Site&quot;), and how we use it.
         </p>

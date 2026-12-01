@@ -140,7 +140,7 @@ export function CoachCTA() {
 
                 <form onSubmit={handleSubmit} className="space-y-5">
                   <div className="space-y-2">
-                    <Label htmlFor="coach-name">Full Name *</Label>
+                    <Label htmlFor="coach-name">Full Name</Label>
                     <Input
                       id="coach-name"
                       name="name"
@@ -154,7 +154,7 @@ export function CoachCTA() {
 
                   <div className="grid sm:grid-cols-2 gap-4">
                     <div className="space-y-2">
-                      <Label htmlFor="coach-phone">Phone Number *</Label>
+                      <Label htmlFor="coach-phone">Phone Number</Label>
                       <Input
                         id="coach-phone"
                         name="phone"
@@ -167,7 +167,7 @@ export function CoachCTA() {
                       />
                     </div>
                     <div className="space-y-2">
-                      <Label htmlFor="coach-email">Email *</Label>
+                      <Label htmlFor="coach-email">Email</Label>
                       <Input
                         id="coach-email"
                         name="email"
@@ -183,7 +183,7 @@ export function CoachCTA() {
 
                   <div className="grid sm:grid-cols-2 gap-4">
                     <div className="space-y-2">
-                      <Label htmlFor="coach-sport">Sport Specialty *</Label>
+                      <Label htmlFor="coach-sport">Sport Specialty</Label>
                       <select
                         id="coach-sport"
                         name="sport"
@@ -199,7 +199,7 @@ export function CoachCTA() {
                       </select>
                     </div>
                     <div className="space-y-2">
-                      <Label htmlFor="coach-experience">Years of Experience *</Label>
+                      <Label htmlFor="coach-experience">Years of Experience</Label>
                       <select
                         id="coach-experience"
                         name="experience"
@@ -218,7 +218,7 @@ export function CoachCTA() {
                   </div>
 
                   <div className="space-y-2">
-                    <Label htmlFor="coach-location">Location / City *</Label>
+                    <Label htmlFor="coach-location">Location / City</Label>
                     <Input
                       id="coach-location"
                       name="location"
