@@ -1,5 +1,5 @@
 import Link from "next/link"
-import { Mail, MapPin, Instagram, Facebook, Linkedin } from "lucide-react"
+import { Mail, MapPin, Instagram, Linkedin } from "lucide-react"
 
 const footerLinks = {
   Platform: [
@@ -24,7 +24,6 @@ const footerLinks = {
 
 const socialLinks = [
   { icon: Instagram, href: "https://www.instagram.com/brotrainings", label: "Instagram" },
-  { icon: Facebook, href: "https://www.facebook.com/share/1E8CzKdxHc/", label: "Facebook" },
   { icon: Linkedin, href: "https://www.linkedin.com/company/brotrainings/", label: "LinkedIn" }
 ]
 
@@ -83,7 +82,7 @@ export function Footer() {
         {/* Bottom */}
         <div className="mt-12 pt-8 border-t border-border flex flex-col sm:flex-row justify-between items-center gap-4">
           <p className="text-sm text-muted-foreground">
-            © 2024–2025 BRO Inc. All rights reserved.
+            © 2023–2025 BRO Inc. All rights reserved.
           </p>
           
           <div className="flex items-center gap-4">
